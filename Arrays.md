@@ -1,11 +1,8 @@
 # Arrays
 
+## About
+
 This article assumes a basic understanding of how arrays are implemented and used in ChoiceScript ([wiki](https://choicescriptdev.fandom.com/wiki/Arrays)).
-
-## Recap
-
-Arrays
-
 
 When creating and using variables with cslib, a number of additional conventions must be understood, and followed. These might seem like a bit of a bother at first, but we can assure you, they will make your life (and your game development) much easier in the long run.
 
@@ -66,3 +63,7 @@ Value Push
 *else
   *bug Well it should have done!
 ```
+
+## Global References
+
+Whilst ChoiceScript supports both local (created by `*temp`) and global (created by `*create`) arrays, all of cslib's routines only support global arrays.
