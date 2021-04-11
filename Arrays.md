@@ -18,7 +18,7 @@ Note the quotes around the "my_arr" in the example below:
 *comment this refers to the variables named: 'my_arr_n' where 'n' is a numerical index
 ```
 
-You can read more about references on the wiki page.
+You can read more about references on the [wiki page](https://github.com/ChoicescriptIDE/cslib/wiki/References).
 
 ## Size attributes
 
