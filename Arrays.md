@@ -54,7 +54,7 @@ Value Pop
 *create my_arr_3 "!"
 
 *comment remove the last value from the array
-*gosub_scene cslib_array "my_arr" pop
+*gosub_scene cslib_array pop "my_arr"
 *if my_arr_count < 3
   cslib modified _count for us!
 *else
