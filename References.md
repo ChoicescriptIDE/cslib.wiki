@@ -19,7 +19,7 @@ However, if we want to adjust a variable outside of the scope of the routine, th
 But why would we ever need more than that?
 Well, below is a simple example of a call to 'max' in cslib_number, to help us determine our player's highest stat.
 ```
-*temp highest_stat 0
+*temp highest_value 0
 *gosub_scene number max stat_str stat_dex stat_con stat_wis
 *set highest_value cslib_ret
 ```
