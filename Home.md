@@ -7,6 +7,5 @@ Meanwhile, if you fancy contributing yourself, please feel free! We'd really app
 ## Quick Links
 ### Topics
 
-* cslib_ret
-* value references
-* cslib arrays
+* [Arrays](https://github.com/ChoicescriptIDE/cslib/wiki/Arrays)
+* [References](https://github.com/ChoicescriptIDE/cslib/wiki/References)
