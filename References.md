@@ -58,7 +58,7 @@ Passing a reference to a cslib function allows cslib to manipulate the original 
 
 Again, cslib_array relies very heavily on this principal, as it often needs to manipulate an entire "array" worth of variables -- something that isn't practical to do by returning a single value.
 
-### Executing ...
+### Passing Routines Around
 
 Probably the most powerful (and dangerous!? ⚠️) use-case. The ChoiceScript commands `*gosub` and `*gosub_scene` also support the curly brace notation, which allows us to pass scenes and labels via reference. This means we can effectively pass arbitrary routines to other routines to call (see how that could get confusing?).
 
