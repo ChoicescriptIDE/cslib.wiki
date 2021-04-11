@@ -71,7 +71,7 @@ Value Push
 
 *comment check we have space left in the array before pushing
 *if (my_arr_count < my_arr_max)
-  *gosub_scene cslib_array "my_arr" pop
+  *gosub_scene cslib_array push "my_arr" "?"
 *else
   *goto not_enough_space
 *if my_arr_count = 3
@@ -79,3 +79,4 @@ Value Push
 *else
   *bug Well it should have done!
 ```
+Note that in the above example, _count was purposefully set as 2, i.e. it's ignoring the value of my_arr_3 and considers it to be available. When push is called, the routine will replace "!" for "?" and increase the _count from 2 to 3. 
