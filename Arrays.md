@@ -18,6 +18,8 @@ Note the quotes around the "my_arr" in the example below:
 *comment this refers to the variables named: 'my_arr_n' where 'n' is a numerical index
 ```
 
+You can read more about references on the wiki page.
+
 ## Size attributes
 
 Any cslib function that accepts an array may assume (by convention) that the array has both a _count and a _max attribute associated with it (if it doesn't, things will probably go BOOM 💥).
