@@ -79,4 +79,6 @@ Value Push
 *else
   *bug Well it should have done!
 ```
-Note that in the above example, _count was purposefully set as 2, i.e. it's ignoring the value of my_arr_3 and considers it to be available. When push is called, the routine will replace "!" for "?" and increase the _count from 2 to 3. 
+Note that in the above example, _count was purposefully set as 2, i.e. it's ignoring the value of my_arr_3 and considers it to be available. When push is called, the routine will replace "!" for "?" and increase the _count from 2 to 3.
+
+If we had left _count at 3, then cslib would have thrown a 'my_arr is already at max length' style error.
